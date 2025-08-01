@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/S-Pushkar/location-based-attendance-system-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/S-Pushkar/location-based-attendance-system-nextjs.git
